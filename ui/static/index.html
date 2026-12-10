@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Patois ASR</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <main class="stage">
+      <header class="hero">
+        <p class="brand">Patois</p>
+        <h1>Test an ASR model</h1>
+        <p class="lede">Pick a checkpoint, drop audio or record live, and turn Jamaican speech into text.</p>
+      </header>
+
+      <section class="console" aria-label="Transcription console">
+        <label class="field">
+          <span class="label">Model</span>
+          <div class="select-wrap">
+            <select id="model" name="model"></select>
+          </div>
+        </label>
+
+        <div
+          id="dropzone"
+          class="dropzone"
+          tabindex="0"
+          role="button"
+          aria-label="Upload audio file"
+        >
+          <input id="file" type="file" accept="audio/*,.wav,.mp3,.flac,.m4a,.ogg" hidden />
+          <div class="drop-inner">
+            <p class="drop-title">Drop audio here</p>
+            <p class="drop-sub">or click to choose a file</p>
+            <p id="filename" class="filename" hidden></p>
+          </div>
+          <audio id="preview" controls hidden></audio>
+        </div>
+
+        <div class="record-bar">
+          <button id="record" class="record" type="button" aria-pressed="false">
+            <span class="record-dot" aria-hidden="true"></span>
+            <span id="record-label">Record</span>
+          </button>
+          <p id="timer" class="timer" hidden>0:00</p>
+        </div>
+
+        <div class="actions">
+          <button id="transcribe" class="primary" type="button" disabled>Transcribe</button>
+          <p id="status" class="status" aria-live="polite"></p>
+        </div>
+
+        <div id="result" class="result" hidden>
+          <span class="label">Transcript</span>
+          <p id="transcript"></p>
+          <p id="meta" class="meta"></p>
+        </div>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

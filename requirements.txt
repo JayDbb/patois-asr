@@ -1,0 +1,19 @@
+torch>=2.2
+transformers>=4.45
+datasets>=2.20
+accelerate>=0.33
+peft>=0.12
+evaluate>=0.4
+jiwer>=3.0
+librosa>=0.10
+soundfile>=0.12
+tqdm>=4.66
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+# Optional: newer `datasets` prefers torchcodec, but we decode via soundfile/librosa
+# to avoid the FFmpeg dependency on Mac.
+
+# Parakeet (CUDA only) — install on the GPU machine:
+#   pip install 'nemo_toolkit[asr]'
+# Lightning comes in via NeMo; do not install nemo on Mac for training.

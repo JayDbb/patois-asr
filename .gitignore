@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Training artifacts (large)
+models/**/weights/
+models/**/checkpoints/
+models/**/nemo_data/
+models/**/lightning_logs/
+*.nemo
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Keep small run metadata if you want it tracked — uncomment to ignore:
+# models/**/run_config.json
+
+# Data / eval outputs
+benchmark_data/
+benchmark_results.json
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.webm
+
+# Hugging Face / datasets local caches in-repo
+.cache/
+datasets_cache/
