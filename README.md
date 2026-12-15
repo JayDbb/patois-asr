@@ -103,7 +103,8 @@ sequenceDiagram
 ```
 
 ## Related Papers
-[JamPatoisNLI](https://arxiv.org/pdf/2212.03419)
-[Scaling Speech Technology to 1,000+ Languages](https://arxiv.org/pdf/2305.13516)
-[Scaling Speech Technology to 1,000+ Languages Repo](https://github.com/facebookresearch/fairseq/tree/main/examples/mms)
+[JamPatoisNLI](https://arxiv.org/pdf/2212.03419) | 
+[Scaling Speech Technology to 1,000+ Languages](https://arxiv.org/pdf/2305.13516) | 
+[Scaling Speech Technology to 1,000+ Languages Repo](https://github.com/facebookresearch/fairseq/tree/main/examples/mms) |
+[MMS (CTC) Forced Aligner](https://github.com/MahmoudAshraf97/ctc-forced-aligner)
 
